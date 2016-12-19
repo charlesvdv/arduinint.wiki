@@ -1,5 +1,3 @@
-# Configuration
-
 The configuration allow you to change the interpretation mode of arduinint. The configuration is a simple JSON with various key/value.
 
 ## Basic configuration
