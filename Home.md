@@ -4,7 +4,7 @@ Welcome to the arduinint wiki!
 
 ### For the user
 - [Write the configuration](Configuration)
-- Launch the interpreter
+- [Launch the interpreter](Launch)
 - Understand the output
 
 ### For developer
