@@ -5,6 +5,6 @@ Welcome to the arduinint wiki!
 ### For the user
 - [Write the configuration](Configuration)
 - [Launch the interpreter](Launch)
-- Understand the output
+- [Understand the output](Understand the output)
 
 ### For developer
